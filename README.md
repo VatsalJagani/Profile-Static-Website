@@ -1,10 +1,14 @@
 # Profile-Static-Website
 Profile Static Website - https://splk.in
 
+One page of plain HTML and CSS, with no build step. `index.html`, `main.css` and the `img/` folder are all the live site uses; the larger files in `image/` are the originals.
+
+Preview it locally with `python3 -m http.server` and open http://localhost:8000.
+
 
 ## Deploy on your server on apache2
 * apt-get install apache2
-* cp -r Website/* /var/www/html/
+* cp -r index.html main.css favicon.png img /var/www/html/
 
 
 ## Deploying GitHub pages directly to custom domain
